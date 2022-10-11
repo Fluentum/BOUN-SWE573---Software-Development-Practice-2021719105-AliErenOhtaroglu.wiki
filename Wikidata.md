@@ -1,4 +1,4 @@
-### What is Wikidata - I really heard it first time ever.
+# What is Wikidata - I really heard it first time ever.
 
 Here is web page ladies and gentleman: https://www.wikidata.org/wiki/Wikidata:Main_Page
 Not knowing is not a shame, but not learning is a shame. :)
@@ -13,7 +13,7 @@ Within webpage there are numerous tools. https://www.wikidata.org/wiki/Wikidata:
 
 Mainly for editing and making queries to retrieve data. Options for different programming languages are possible too. https://www.wikidata.org/wiki/Wikidata:Tools/For_programmers
 
-# Sample Query and Query Builder
+### Sample Query and Query Builder
 
 One of them is query service and query builder. It works with SPARQL languague. Even if you do not know the languague, you can use query builder to retrieve data up to a certain depth. Address of query builder: https://query.wikidata.org/querybuilder/?uselang=en
 For example: By selecting property: product or material produced and value: bearing, I got list of companies who manufactures bearings. 
