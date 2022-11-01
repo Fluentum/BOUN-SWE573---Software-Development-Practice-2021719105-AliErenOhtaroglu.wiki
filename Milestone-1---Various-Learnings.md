@@ -46,5 +46,17 @@ Shall be scalable for the future. Shall carry big amount of users since this is 
 
 App shall be compatible with Chrome web browser. (in the real life it should include ios and android as well)
 
+### Backend
+
+Python is selected because:
+* Works well with Django framework
+* Ready to be used with ease
+* Personal decision to learn Python because it complies with new technologies like ML or AI
+
+(Side note: Second main option was to select JavaScript. Reasons behind: Popular like Python, Can be used for front and backend development, better code readability, Light-weight Scripting language, Dynamic Typing, Interpreted, Object-Oriented programming support, Client-Side Validation, Huge community support source: https://www.geeksforgeeks.org/top-7-programming-languages-for-backend-web-development/)
+
+### Frontend
+
+
 
 
