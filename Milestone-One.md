@@ -1,4 +1,6 @@
-# Milestone 1  
+# Milestone 1 - Explanation Files  
+
+The below studies are done and recorded on excel file. Suzan Hoca commented: Use computer science specific tools. Use the tools what other software engineers are using. Don't use excel. Requirements are not in proper content. Re-visit them. 
 
 Files: 
 Requirements 
