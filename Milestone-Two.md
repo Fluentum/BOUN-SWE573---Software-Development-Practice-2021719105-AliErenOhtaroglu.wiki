@@ -245,7 +245,7 @@ after populating dictionary, use 'context' to pass data to view.
 
 later in view.py you can process this. example:
 {% for post in posts %}
-        <h1>{{ post.title }}</h1>
+        h1{{ post.title }}</h1>
         <p>By {{ post.author }} on {{ post.date_posted }}</p>
         <p>{{ post.content }}</p>
     {% endfor %}
