@@ -31,12 +31,12 @@ You are not alone poor coder. Publish your photo, put you bio. Collaborate with 
 Resource of the information up to now: https://careerfoundry.com/en/blog/web-development/what-is-github/
 
 
-## Rich story
+# Rich story
 User stories provide **rich** information. Behind only roles and activities, stories can teach programmers the why of the story. So, you can find un-said other requirements. You can understand the customer and innovate to delight them. You know how to write software or lets say only your domain knowledge. By listening users, you also learn their perspective and pain points. This is not the only input to your process but this helps you. So, build on it.
 
 It is like touching the real life of a live person. While stating roles and activities, it is always the thoughts. 
 
-## User story, user story. What is user story?
+# User story, user story. What is user story?
 
 A u.s. should have 
 * Who is involved? What is the role, if necessary!
@@ -49,14 +49,14 @@ Resource 1: https://www.interaction-design.org/literature/topics/user-scenarios#
 Resource 2:https://methods.18f.gov/decide/user-scenarios/
 
 
-## MVC Explained
+# MVC Explained
 
-### Definition
+# Definition
 MVC is one of the architecture types.
 
 An application is divided into three parts. Those are 1-model, 2-view, 3-controller.
 
-### Details of M-V-C
+# Details of M-V-C
 
 Now lets see the details of them separately.
 
@@ -72,5 +72,5 @@ A diagram explaining the MVC
 
 source of information: https://www.freecodecamp.org/news/model-view-architecture/
 
-### First Mock-up
+# First Mock-up
 ![image](https://user-images.githubusercontent.com/115422651/197825000-fc3256b1-8aff-4d1a-9844-13bd346432e8.png)
