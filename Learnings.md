@@ -71,3 +71,6 @@ A diagram explaining the MVC
 ![image](https://user-images.githubusercontent.com/115422651/199988909-5a62cc98-a520-4cc9-825b-cfba10bf1a7a.png)
 
 source of information: https://www.freecodecamp.org/news/model-view-architecture/
+
+### First Mock-up
+![image](https://user-images.githubusercontent.com/115422651/197825000-fc3256b1-8aff-4d1a-9844-13bd346432e8.png)
